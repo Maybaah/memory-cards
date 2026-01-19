@@ -1,0 +1,15 @@
+# Scores directory (contains user data)
+scores/
+
+# PHP session files
+*.session
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
